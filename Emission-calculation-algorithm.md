@@ -1,0 +1,1 @@
+This page will describe the emission calculation algorithm and how it is implemented
