@@ -4,6 +4,7 @@ The web server will expose a REST API to allow for the client to make asynchrono
 
 ## GET operations
 
+`GET /route`
 
 ## POST operations
 
