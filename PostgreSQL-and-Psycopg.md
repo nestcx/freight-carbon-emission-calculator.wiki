@@ -217,7 +217,7 @@ alternately, psycopg2 can be installed like this: `python3.x -m pip install psyc
 <br>
 <br>
 
-### 2. An Example Application
+## 2. An Example Application
 
 ```python
 import psycopg2
