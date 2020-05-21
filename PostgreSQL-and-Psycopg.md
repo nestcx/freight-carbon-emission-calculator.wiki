@@ -70,7 +70,7 @@ If the cluster is down, we need to start the postgres server:
 
 <br>
 
-#### 2.2 Database Roles
+### 2.2 Database Roles
 
 - Database access permissions are managed using the concept of roles. 
 - A role can be thought of as a database user, or a group of database users.
@@ -126,7 +126,7 @@ To verify the connection information once inside the interactive terminal, run `
 <br>
 <br>
 
-### 3. Creating a Database
+## 3. Creating a Database
 
 
 Our goal will be to create a database with this schema:
@@ -191,7 +191,7 @@ afcc=>SELECT * FROM team_members;
 <br>
 <br>
 
-### 4. Creating  a Database Cluster
+## 4. Creating  a Database Cluster
 
 -- TODO
 
@@ -206,7 +206,7 @@ afcc=>SELECT * FROM team_members;
 
 <br>
 
-### 1. Installation
+## 1. Installation
 
 `apt install libpq-dev`
 
