@@ -21,7 +21,9 @@ All the postgres tools and programs live inside these two directories:
 /usr/lib/postgresql/12/bin
 ```
 
-- insert screenshots
+![directory1](https://i.imgur.com/j9rt18I.png)
+
+![directory2](https://i.imgur.com/Y4ajyrZ.png)
 
 <br>
 
@@ -56,7 +58,7 @@ After installation, postgres automatically creates a **database cluster** locate
 
 To see all database clusters on your system, run `pg_lsclusters`
 
-- insert screenshot
+![clusters](https://i.imgur.com/QDvsBmx.png)
 
 I have two clusters, one for PostgreSQL 11 and one for PostgreSQL 12, as I have both versions on my system. The first runs on port 5432 - the default port for PostgreSQL connections - and the second runs on port 5433. Later when we create another cluster in a custom directory, we will have to change it's port number to one not currently in use.
 
