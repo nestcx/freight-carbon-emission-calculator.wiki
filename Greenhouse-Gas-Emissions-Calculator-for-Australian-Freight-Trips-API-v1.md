@@ -2,7 +2,7 @@
 
 ###### written by Marcus Valentino
 
-
+<br>
 
 i. Overview
 
@@ -12,13 +12,13 @@ iii. Interface
 
 iv. Issues
 
-
+<br>
 
 ### Overview 
 
 This calculator provides the means to estimate greenhouse gas emissions (carbon dioxide, nitrous oxide, and methane) from a given freight truck trip in Australia. It accounts for several trip-specific factors to calculate the fuel consumption for the trip, such as load weight and the different areas the truck will travel through, and then calculates the emission of each gas type according to a formula derived from the National Greenhouse and Energy Reporting scheme, and data used from National Greenhouse Accounts (NGA) Factors.
 
-
+<br>
 
 ### How it works
 
@@ -36,7 +36,7 @@ The first part of this calculation is the estimation of fuel consumption for a g
 
 The calculation of each of these factors occurs according to the order below.
 
-
+<br>
 
 #### Fuel economy
 
@@ -46,7 +46,7 @@ It has a fuel economy of x/100km
 
 Future iterations of this calculation will be able to determine the most probable type of truck based on a per-trip basis. This has not yet been implemented.
 
-
+<br>
 
 #### Load weight
 
@@ -54,23 +54,24 @@ The amount of load weight a truck is carrying directly affects it's fuel economy
 
 The current data we are using for this correlation is based on *** which states that:  for every 1 tonne of weight, fuel economy *decreases* by 1.1%
 
-
+<br>
 
 #### Trip distance
 
 After the adjusted fuel economy has been calculated, the trip distance is used to calculate the amount of fuel used for the trip.
 
 
-
+<br>
+<br>
 
 
 The second part of this calculation is the calculation of each greenhouse gas emission.
 
 The formula implemented is derived from the National Greenhouse and Energy Reporting (Measurement) Determination 2008, Division 2.2.2 - "*Method 1 - emissions of carbon dioxide, methane and nitrous oxide from solid fuel*s".
 
-![image-20200813151946641](/home/marcus/.config/Typora/typora-user-images/image-20200813151946641.png) 
+![image-20200813151946641](https://imgur.com/6TJJYa8) 
 
-
+<br>
 
 The value for ***Q<sub>i</sub>*** is the fuel consumption value calculated in the first part of this process, expressed in kilolitres.
 
@@ -85,7 +86,7 @@ The values for ***EC<sub>i</sub>*** and ***EF<sub>ijoxec</sub>*** are derived fr
 - *N<sub>2</sub>O* = `0.5`
 
 
-
+<br>
 
 
 ### Interface
@@ -103,7 +104,7 @@ arguments:
 | load_weight            | tonnes           |
 | fuel_economy           | litres per 100km |
 
-
+<br>
 
 ### Issues
 
