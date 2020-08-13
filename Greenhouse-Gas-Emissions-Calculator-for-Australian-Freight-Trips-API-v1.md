@@ -70,6 +70,7 @@ The second part of this calculation is the calculation of each greenhouse gas em
 The formula implemented is derived from the National Greenhouse and Energy Reporting (Measurement) Determination 2008, Division 2.2.2 - "*Method 1 - emissions of carbon dioxide, methane and nitrous oxide from solid fuel*s".
 
 ![image-20200813151946641](https://imgur.com/6TJJYa8) 
+![imgg](https://i.imgur.com/6TJJYa8.png)
 
 <br>
 
