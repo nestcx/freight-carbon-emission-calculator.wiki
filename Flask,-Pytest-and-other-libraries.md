@@ -1,6 +1,6 @@
 # Installing Flask, the virtual environment and other libraries
 
-To install all Flask, the libraries and the virtual environment, follow the steps below:
+To install Flask, the libraries and the virtual environment, follow the steps below:
 
 1. Go to the repo root directory, which is the afcc_web_app, via the command line.
 
