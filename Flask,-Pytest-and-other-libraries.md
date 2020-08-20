@@ -37,11 +37,19 @@ The server should now be online and you should be able to enter these URLs in yo
 
 # Unit testing with Pytest
 
-Assuming that all libraries have been installed correctly, unit testing should be very simple. On the command, make sure that you're at the Repo root directory, which is afc_web_app and type:
+Assuming that all libraries have been installed correctly, unit testing should be very simple. Using the command line, make sure that you're at the Repo root directory, which is afc_web_app and type:
 
 `python -m pytest`
 
+## Creating unit tests
 
+Pytest has some conventions that you must follow in order for it work properly.
+
+First off, all files with unit tests inside them should be named as test_{filename}.py. For example: test_data_conversion.py
+
+Second, all unit test functions must be named test_{name_of_test}
+
+For more information about conventions, look here: [https://docs.pytest.org/en/stable/goodpractices.html#conventions-for-python-test-discovery](https://docs.pytest.org/en/stable/goodpractices.html#conventions-for-python-test-discovery)
 
 # Extra documentation
 
