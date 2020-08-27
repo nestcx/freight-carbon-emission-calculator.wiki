@@ -1,4 +1,4 @@
-## Greenhouse Gas Emissions Calculator for Australian Freight Trips API v1
+## AFCC API
 
 ###### written by Marcus Valentino
 
@@ -69,7 +69,7 @@ The second part of this calculation is the calculation of each greenhouse gas em
 
 The formula implemented is derived from the National Greenhouse and Energy Reporting (Measurement) Determination 2008, Division 2.2.2 - "*Method 1 - emissions of carbon dioxide, methane and nitrous oxide from solid fuel*s".
 
-![image-20200813151946641](https://imgur.com/6TJJYa8) 
+
 ![imgg](https://i.imgur.com/6TJJYa8.png)
 
 <br>
@@ -92,24 +92,83 @@ The values for ***EC<sub>i</sub>*** and ***EF<sub>ijoxec</sub>*** are derived fr
 
 ### Interface
 
-The API has one function with several optional and required data inputs:
+<span style="font-size: 1.4rem">**API Endpoint**:  `POST /shipment`</span> 
 
-function: 
+***Context***
 
-arguments:
+- Cario creates a shipment for one shipment.
 
-| **Argument**           | **Data Format**  |
-| ---------------------- | ---------------- |
-| trip_start_co-ordinate | -                |
-| trip_end_co-ordinate   | -                |
-| load_weight            | tonnes           |
-| fuel_economy           | litres per 100km |
 
 <br>
 
-### Issues
+***Parameters***
 
-TODO
+<span style="font-family: monospace">start_address</span> <span style="color:grey; font-weight: bold">(string)</span>  <sup style="color:#ee784a; font-weight: bold">REQUIRED</sup>
+
+<span style="font-family: monospace">end_address</span> <span style="color:grey; font-weight: bold">(string)</span>  <sup style="color:#ee784a; font-weight: bold">REQUIRED</sup>
+
+<span style="font-family: monospace">load_weight</span> <span style="color:grey; font-weight: bold">(positive decimal)</span>  <sup style="color:#ee784a; font-weight: bold">REQUIRED</sup>
+
+<span style="font-family: monospace">load_weight_unit</span> <span style="color:grey; font-weight: bold">(enum)</span>  <sup style="color:#ee784a; font-weight: bold">REQUIRED</sup>
+
+
+<br>
+
+***Usage***
+
+```
+curl /shipment
+-d start_address="20 Collins Street, Melbourne, VIC, Australia"
+-d end_address="Preston, VIC, Australia"
+-d load_weight=988
+-d load_weight_unit=kg
+```
+
+<br>
+
+***Returns***
+
+```JSON
+{
+  "trip_distance": 9.1693, 
+  "trip_duration": "00:13:24", 
+  "calculated_fuel_economy": 19.59325, 
+  "fuel_consumption": 1.7965638722500001, 
+  "trip_emissions": {
+    "carbon_dioxide_emission": 0.0048473808462726154, 
+    "methane_emission": 4.160841928131e-06, 
+    "nitrous_oxide_emission": 3.4673682734425e-05
+  },
+  "start_location": {
+      "resolved_address": "10 Smith Street, Collingwood, VIC, Australia", 
+      "longitude": 144.98293,
+      "latitude": -37.808042
+    }, 
+    "end_location": {
+        "resolved_address": "Preston, VIC, Australia", 
+        "longitude": 145.007808,
+        "latitude": -37.741694
+    }
+}
+```
+
+<br>
+
+Response Parameters and Units
+
+| parameter               | unit            |
+| ----------------------- | --------------- |
+| trip_distance           | kilometres      |
+| trip_duration           | HH:MM:SS        |
+| calculated_fuel_economy | l/100km         |
+| fuel_consumption        | litres          |
+| carbon_dioxide_emission | CO2-e tonnes    |
+| methane_emission        | CO2-e tonnes    |
+| nitrous_oxide_emission  | CO2-e tonnes    |
+| resolved_address        | address         |
+| longitude               | Decimal Degrees |
+| latitude                | Decimal Degrees |
+
 
 
 
