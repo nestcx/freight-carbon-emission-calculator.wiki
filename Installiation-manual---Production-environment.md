@@ -13,6 +13,8 @@
 
 ## 1. Create the virtual environment
 
+Navigate to the folder that you want to store the application in through the terminal, and type:
+
 ```
 mkdir webapp
 cd webapp
