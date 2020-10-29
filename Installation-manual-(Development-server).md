@@ -22,54 +22,63 @@ Download the zip file from Github and unzip it:
 [https://github.com/nestcx/freight-carbon-emission-calculator.zip](https://github.com/nestcx/freight-carbon-emission-calculator.zip)
 
 2. Go to the repo root directory, which is the afcc_web_app, via the command line.
+3. If you have Python 3 installed, create the virtual environment by typing: 
 
-3. If you have Python 3 installed and are on a Windows machine, create the virtual environment by typing: 
+Windows:  `py -3 -m venv venv`
 
-`py -3 -m venv venv` 
+Mac/Linux:  `python3 -m venv venv` 
 
 4. Activate the virtual environment by typing: 
 
-`venv\Scripts\activate`
+Windows: `venv\Scripts\activate`
+
+Mac/Linux: `. venv/bin/activate`
 
 5. To install all the required libraries, type: 
 
-`pip install -r requirements.txt`
+Windows: `pip install -r requirements.txt`
 
-# 6. Setting up the database with PGAdmin
+Max/Linux `python3 -m pip install -r requirements.txt`
+
+
+
+# 1. Setting up the database with PGAdmin
 
 We have included a dump of the database which contains all the database tables required for the app to function, as well as records containing geospatial data, which is used as part of the algorithm. To install
 
-## 6.1 Creating the database
+## 1.1 Creating the database
 
-6.1.1. Enter a name for the server
+11.1. Enter a name for the server
 
-6.1.2. Enter a hostname/address for the server. Enter `localhost` if server is to be hosted locally
+1.1.2. Enter a hostname/address for the server. Enter `localhost` if server is to be hosted locally
 
-6.1.3. Enter a password
+1.1.3. Enter a password
 
-6.1.4. Create a new database table:
+1.1.4. Create a new database table:
 
-6.1.5. Right click on the newly created server in the explorer
+1.1.5. Right click on the newly created server in the explorer
 
-6.1.6. Select Create > Database from the dropdown menu
+1.1.6. Select Create > Database from the dropdown menu
 
-6.1.7. Enter a name for the db
+1.1.7. Enter a name for the db
 
-6.1.8. Click save
-
-
-### 6.2 Restore the backup file
-
-6.2.1 Right click on the newly created database in the explorer
-
-6.2.2 Select Restore from the dropdown menu
-
-6.2.3 Navigate to the folder with the 'afcc_database_dump' file (The file that we have delivered), then select the file (Make sure to choose 'All files' for the format select option)
-
-6.2.4 Click restore
+1.1.8. Click save
 
 
-## 7. Modify the Configurations
+### 1.2 Restore the backup file
+
+1.2.1 Right click on the newly created database in the explorer
+
+1.2.2 Select Restore from the dropdown menu
+
+1.2.3 Navigate to the folder with the 'afcc_database_dump' file (The file that we have delivered), then select the file (Make sure to choose 'All files' for the format select option)
+
+1.2.4 Click restore
+
+
+
+
+## 2. Modify the Configurations
 
 On startup, the web server reads the configs.json file to setup app.configs. These need to be configured beforehand
 
@@ -103,10 +112,12 @@ You also need to configure the mail server settings for sending emails.
 
 
 
-# 8. Running the Flask web server
+# 3. Running the Flask web server
 
 To run the Flask web server, first ensure that you're at the Repo's root directory, which in our case is 'afcc_web_app'.
 Then type: 
+
+Windows:
 
 `set FLASK_APP=afcc`
 
@@ -114,9 +125,23 @@ Then type:
 
 `flask run`
 
+
+
+Mac/Linux:
+
+`export FLASK_APP=afcc`
+
+`export FLASK_ENV=development`
+
+`flask run`
+
+
+
 The server should now be online and you should be able to enter these URLs in your browser: 
 
 [http://localhost:5000](http://localhost:5000)
+
+
 
 # 9. Unit testing with Pytest
 
