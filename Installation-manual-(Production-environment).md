@@ -25,6 +25,9 @@ python3 -m venv venv
 
 `py -3 -m venv venv`
 
+Download the zip file containing the packaged application here: **[Download](https://github.com/nestcx/freight-carbon-emission-calculator/raw/master/Packaged%20app/Australian%20Freight%20Carbon%20Calculator.zip)**
+
+
 Then move the afcc-1.0.0-py3-none-any.whl, requirements.txt, and configs.json files to the newly created folder
 
 <br />
