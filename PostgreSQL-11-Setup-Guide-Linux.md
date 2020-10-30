@@ -195,58 +195,7 @@ afcc=>SELECT * FROM team_members;
 
 -- TODO
 
-<br>
---------
-<br>
 
-# Psycopg2
-
-- "the most popular PostgreSQL adapter for the Python"
-- wraps the PostgreSQL libpq library, an API that allows client programs to interact with a PostgreSQL server
-
-<br>
-
-## 1. Installation
-
-`apt install libpq-dev`
-
-`pip install psycopg2`
-
-alternately, psycopg2 can be installed like this: `python3.x -m pip install psycopg2`
-
-<br>
-<br>
-
-## 2. An Example Application
-
-```python
-import psycopg2
-
-conn = psycopg2.connect("dbname=testdb port=5433 user=marcus")
-cur = conn.cursor()
-
-team_members_list = [
-        ("101546777", "Huseyin Burak Erozkan", "member"), 
-        ("101903197", "Saikiran Solanki", "liason"), 
-        ("100582812", "James Howell", "member"), 
-        ("769694900", "Peter Clark", "member"), 
-        ("123456789", "Fazal Husain", "member")]
-
-cur.executemany("INSERT INTO team_members VALUES(%s, %s, %s);", team_members_list)
-
-conn.commit()
-
-cur.execute("SELECT * FROM team_members")
-team_members = cur.fetchall()
-
-for member in team_members:
-    print(member[1])
-
-cur.close()
-conn.close()
-```
-
------
 
 created by Marcus Valentino
 last modified: 21/5/20 7:22 PM
