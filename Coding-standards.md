@@ -1,1 +1,0 @@
-This page will explain the coding standards members should adhere to for this project
